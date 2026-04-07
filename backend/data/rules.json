@@ -1,0 +1,160 @@
+{
+  "rules": [
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "GULF",
+      "fare_type": "Economy Value",
+      "charges": {
+        "before_3_days": 6000,
+        "within_3_days": 8000
+      }
+    },
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "GULF",
+      "fare_type": "Economy Classic",
+      "charges": {
+        "before_3_days": 6000,
+        "within_3_days": 8000
+      }
+    },
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "GULF",
+      "fare_type": "Economy Flex",
+      "charges": {
+        "fixed": 999
+      }
+    },
+
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "APAC",
+      "fare_type": "Economy Value",
+      "charges": {
+        "fixed": 8000
+      }
+    },
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "APAC",
+      "fare_type": "Economy Classic",
+      "charges": {
+        "fixed": 6000
+      }
+    },
+    {
+      "airline": "Air India",
+      "type": "fare",
+      "region": "APAC",
+      "fare_type": "Economy Flex",
+      "charges": {
+        "fixed": 999
+      }
+    },
+
+    {
+      "airline": "IndiGo",
+      "type": "route",
+      "region": "GULF",
+      "charges": {
+        "4_24_hours": 9000,
+        "24_72_hours": 6500,
+        "72_plus_hours": 5500
+      }
+    },
+    {
+      "airline": "IndiGo",
+      "type": "route",
+      "region": "APAC",
+      "charges": {
+        "4_24_hours": 9000,
+        "24_72_hours": 7000,
+        "72_plus_hours": 6000
+      }
+    },
+    {
+      "airline": "SpiceJet",
+      "type": "route",
+      "region": "GULF",
+      "charges": {
+        "4_24_hours": 9500,
+        "24_72_hours": 7500,
+        "72_plus_hours": 6000
+      }
+    },
+    {
+      "airline": "SpiceJet",
+      "type": "route",
+      "region": "APAC",
+      "charges": {
+        "4_24_hours": 9500,
+        "24_72_hours": 7500,
+        "72_plus_hours": 6000
+      }
+    },
+    {
+      "airline": "Akasa Air",
+      "type": "route",
+      "region": "GULF",
+      "charges": {
+        "4_24_hours": 9000,
+        "24_72_hours": 7000,
+        "72_plus_hours": 5500
+      }
+    },
+    {
+      "airline": "Akasa Air",
+      "type": "route",
+      "region": "APAC",
+      "charges": {
+        "4_24_hours": 10000,
+        "24_72_hours": 9000,
+        "72_plus_hours": 8000
+      }
+    },
+    {
+      "airline": "Air India Express",
+      "type": "route",
+      "region": "GULF",
+      "charges": {
+        "4_24_hours": 8000,
+        "24_72_hours": 8000,
+        "72_plus_hours": 8000
+      }
+    },
+    {
+      "airline": "Air India Express",
+      "type": "route",
+      "region": "APAC",
+      "charges": {
+        "4_24_hours": 8000,
+        "24_72_hours": 8000,
+        "72_plus_hours": 8000
+      }
+    }
+  ],
+
+  "mapping": {
+    "Dubai": "GULF",
+    "Abu Dhabi": "GULF",
+    "Sharjah": "GULF",
+    "UAE": "GULF",
+    "Saudi Arabia": "GULF",
+    "Riyadh": "GULF",
+    "Jeddah": "GULF",
+    "Qatar": "GULF",
+    "Doha": "GULF",
+    "Bahrain": "GULF",
+    "OMAN": "GULF",
+
+    "Thailand": "APAC",
+    "Bangkok": "APAC",
+    "Singapore": "APAC"
+  }
+}

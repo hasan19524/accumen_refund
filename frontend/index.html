@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flight Assistant — Cancellation Policy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="shell">
+      <!-- ── Sidebar ──────────────────────────────────────────── -->
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">✈</div>
+          <div class="brand-text">
+            <span class="brand-name">FlightAssist</span>
+            <span class="brand-sub">Cancellation Policy AI</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <p class="nav-label">Try asking</p>
+          <button class="suggestion" onclick="useSuggestion(this)">
+            Cancel IndiGo flight to Dubai
+          </button>
+          <button class="suggestion" onclick="useSuggestion(this)">
+            Air India cancellation to Singapore
+          </button>
+          <button class="suggestion" onclick="useSuggestion(this)">
+            SpiceJet charges to Bangkok
+          </button>
+          <button class="suggestion" onclick="useSuggestion(this)">
+            Akasa Air to Doha cancellation
+          </button>
+          <button class="suggestion" onclick="useSuggestion(this)">
+            Air India Express to Riyadh
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="status-dot" id="status-dot"></div>
+          <span id="status-label">Connecting…</span>
+        </div>
+      </aside>
+
+      <!-- ── Main chat area ────────────────────────────────────── -->
+      <main class="chat-main">
+        <header class="chat-header">
+          <h1 class="chat-title">Flight Cancellation Policy</h1>
+          <p class="chat-subtitle">
+            Ask about charges for any airline and destination
+          </p>
+        </header>
+
+        <!-- Messages window -->
+        <div class="messages" id="messages">
+          <div class="message bot">
+            <div class="avatar">✈</div>
+            <div class="bubble">
+              <p>
+                Hello! I can explain
+                <strong>flight cancellation charges</strong> for IndiGo, Air
+                India, SpiceJet, Akasa Air, and Air India Express flying to Gulf
+                and APAC destinations.
+              </p>
+              <p style="margin-top: 8px">
+                Try: <em>"Cancel my IndiGo flight to Dubai"</em>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Input bar -->
+        <div class="input-bar">
+          <div class="input-wrap">
+            <input
+              type="text"
+              id="user-input"
+              placeholder="Ask about cancellation charges…"
+              autocomplete="off"
+              onkeydown="if (event.key === 'Enter') sendMessage();"
+            />
+            <button class="send-btn" onclick="sendMessage()" id="send-btn">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+          <p class="input-hint">
+            This assistant explains policy only — it does not process
+            cancellations.
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
